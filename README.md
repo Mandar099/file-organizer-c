@@ -1,4 +1,5 @@
 
+
 # 📂 C File Organizer
 > **Fast | Safe | Undo-Ready | Built in Pure C**
 
@@ -19,7 +20,7 @@
 
 Tired of scrolling through hundreds of loose files in your Downloads folder?  
 **C File Organizer** is a lightning-fast, **100% C** utility that sorts everything into neat, extension-based folders – with built-in dry-run, undo, and source-code protection.
-
+<img width="1917" height="1077" alt="image 1 " src="https://github.com/user-attachments/assets/776c8d94-7a5d-4305-9f70-c1cff69737e0" />
 ---
 
 ## 🚀 Core Features
@@ -48,6 +49,12 @@ Tired of scrolling through hundreds of loose files in your Downloads folder?
 Proceed with actual move? (y/n): _
 
 ```
+
+
+https://github.com/user-attachments/assets/48a9a6f3-3115-47b7-bef2-8815ff788472
+
+
+
 
 ---
 
@@ -136,8 +143,7 @@ file-organizer-c/
 
 ## 🤝 Contribute
 
-Pull requests and feature suggestions are welcome! Feel free to open an issue or submit a PR.
+Pull requests, feature suggestions, and bug reports are more than welcome!
+Check the Issues tab for open tasks.
 
-```
-
-```
+<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=150&section=footer&text=Star%20the%20repo%20if%20it%20saved%20you%20time!&fontSize=16&fontColor=ffffff&animation=twinkling" /> </p><p align="center"> <a href="https://github.com/Mandar099/file-organizer-c"> <img src="https://img.shields.io/badge/⭐_Star_on_GitHub-100000?style=for-the-badge&logo=github&logoColor=white&color=black" /> </a> </p> 
