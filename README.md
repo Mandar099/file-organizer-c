@@ -18,7 +18,7 @@
 
 ## ✨ Why This Exists?
 
-Tired of scrolling through hundreds of loose files in your Downloads folder?  
+Tired of scrolling through hundreds of loose files in your Downloads folder?  just go with this repo
 **C File Organizer** is a lightning-fast, **100% C** utility that sorts everything into neat, extension-based folders – with built-in dry-run, undo, and source-code protection.
 <img width="1917" height="1077" alt="image 1 " src="https://github.com/user-attachments/assets/776c8d94-7a5d-4305-9f70-c1cff69737e0" />
 ---
