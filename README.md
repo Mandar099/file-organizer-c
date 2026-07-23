@@ -1,4 +1,5 @@
 
+
 # 📂 C File Organizer
 > **Fast | Safe | Undo-Ready | Built in Pure C**
 
@@ -19,7 +20,7 @@
 
 Tired of scrolling through hundreds of loose files in your Downloads folder?  
 **C File Organizer** is a lightning-fast, **100% C** utility that sorts everything into neat, extension-based folders – with built-in dry-run, undo, and source-code protection.
-
+<img width="1917" height="1077" alt="image 1 " src="https://github.com/user-attachments/assets/776c8d94-7a5d-4305-9f70-c1cff69737e0" />
 ---
 
 ## 🚀 Core Features
@@ -48,6 +49,12 @@ Tired of scrolling through hundreds of loose files in your Downloads folder?
 Proceed with actual move? (y/n): _
 
 ```
+
+
+https://github.com/user-attachments/assets/48a9a6f3-3115-47b7-bef2-8815ff788472
+
+
+
 
 ---
 
