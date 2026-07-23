@@ -1,62 +1,43 @@
-```markdown
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=38&duration=2500&pause=800&color=2196F3&center=true&vCenter=true&width=800&lines=%F0%9F%93%82+C+File+Organizer;%E2%9A%A1+Fast+%7C+Safe+%7C+Undo-Ready;%F0%9F%92%BB+Built+in+pure+C+(No+Dependencies);%F0%9F%94%8D+Dry-Run+%7C+Blacklist+%7C+Log-based+Restore" alt="Typing SVG" />
-  </a>
-</h1>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=File%20Organizer%20in%20C&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Automatically%20sort%20your%20messy%20folders%20with%20zero%20risk&descAlignY=55&descSize=18" />
-</p>
+# 📂 C File Organizer
+> **Fast | Safe | Undo-Ready | Built in Pure C**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Language-C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Dependencies-None-brightgreen?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Size-~200KB-informational?style=for-the-badge" />
-  <img src="https://img.shields.io/github/license/Mandar099/file-organizer-c?style=for-the-badge&color=blue" />
-</p>
+![Header Banner](https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=File%20Organizer%20in%20C&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Automatically%20sort%20your%20messy%20folders%20with%20zero%20risk&descAlignY=55&descSize=18)
 
-<p align="center">
-  <a href="https://github.com/Mandar099/file-organizer-c/stargazers">
-    <img src="https://img.shields.io/github/stars/Mandar099/file-organizer-c?style=social" />
-  </a>
-  <a href="https://github.com/Mandar099/file-organizer-c/network/members">
-    <img src="https://img.shields.io/github/forks/Mandar099/file-organizer-c?style=social" />
-  </a>
-</p>
+[![Language C](https://img.shields.io/badge/Language-C-00599C?style=for-the-badge&logo=c&logoColor=white)](https://github.com/Mandar099/file-organizer-c)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey?style=for-the-badge)](https://github.com/Mandar099/file-organizer-c)
+[![Dependencies](https://img.shields.io/badge/Dependencies-None-brightgreen?style=for-the-badge)](https://github.com/Mandar099/file-organizer-c)
+[![Size](https://img.shields.io/badge/Size-~200KB-informational?style=for-the-badge)](https://github.com/Mandar099/file-organizer-c)
+[![License](https://img.shields.io/github/license/Mandar099/file-organizer-c?style=for-the-badge&color=blue)](https://github.com/Mandar099/file-organizer-c)
+
+[![Stars](https://img.shields.io/github/stars/Mandar099/file-organizer-c?style=social)](https://github.com/Mandar099/file-organizer-c/stargazers)
+[![Forks](https://img.shields.io/github/forks/Mandar099/file-organizer-c?style=social)](https://github.com/Mandar099/file-organizer-c/network/members)
 
 ---
 
 ## ✨ Why This Exists?
 
 Tired of scrolling through hundreds of loose files in your Downloads folder?  
-**C File Organizer** is a lightning-fast, **100% C** utility that sorts everything into neat, extension-based folders – with built‑in dry‑run, undo, and source‑code protection.
+**C File Organizer** is a lightning-fast, **100% C** utility that sorts everything into neat, extension-based folders – with built-in dry-run, undo, and source-code protection.
 
 ---
 
 ## 🚀 Core Features
 
-<table align="center">
-  <tr>
-    <td>🔍 <b>Extension‑Based Sorting</b><br/>Creates folders automatically (<code>.pdf → PDF/</code>, <code>.jpg → Images/</code>)</td>
-    <td>🛡️ <b>Blacklist Protection</b><br/>Never moves <code>.c</code>, <code>.exe</code>, or the log file itself</td>
-  </tr>
-  <tr>
-    <td>🧪 <b>Dry‑Run Preview</b><br/>Simulate the entire operation before committing</td>
-    <td>⏪ <b>Full Undo System</b><br/>Log‑based restoration returns every file to its original spot</td>
-  </tr>
-  <tr>
-    <td>💬 <b>Interactive CLI Loop</b><br/>Stay in the menu, organize multiple directories without restarting</td>
-    <td>🧠 <b>Robust Input Handling</b><br/>Proper buffer flushing prevents accidental exits</td>
-  </tr>
-</table>
+| Feature | Description |
+| :--- | :--- |
+| 🔍 **Extension-Based Sorting** | Automatically creates folders (e.g., `.pdf` → `PDF/`, `.jpg` → `Images/`) |
+| 🛡️ **Blacklist Protection** | Never moves source files (`.c`), binaries (`.exe`), or logs (`organizer_log.txt`) |
+| 🧪 **Dry-Run Preview** | Preview all file movements before making system changes |
+| ⏪ **Full Undo System** | Log-based restoration returns files to their exact original locations |
+| 💬 **Interactive CLI Loop** | Menu-driven interface allowing multiple operations without auto-exiting |
+| 🧠 **Robust Input Handling** | Consumes leftover stdin buffer characters to prevent accidental exits |
 
 ---
 
-## 🧪 Live Demo (Dry‑Run)
+## 🧪 Live Demo (Dry-Run)
 
-```
+```text
 ------------------- DRY-RUN MODE -------------------
 [WILL MOVE] resume.pdf         -> PDF/resume.pdf
 [WILL MOVE] vacation.jpg       -> Images/vacation.jpg
@@ -65,100 +46,98 @@ Tired of scrolling through hundreds of loose files in your Downloads folder?
 [PROTECTED] organizer_log.txt  (skipped)
 ----------------------------------------------------
 Proceed with actual move? (y/n): _
+
 ```
 
 ---
 
 ## ⚙️ How It Works (Under the Hood)
 
-| Mechanism | Implementation |
-|-----------|----------------|
-| **Directory Traversal** | `opendir()`, `readdir()`, `closedir()` from `<dirent.h>` |
+| Mechanism | Implementation Details |
+| --- | --- |
+| **Directory Traversal** | `opendir()`, `readdir()`, and `closedir()` from `<dirent.h>` |
 | **Folder Creation** | `mkdir()` from `<sys/stat.h>` with mode `0777` |
-| **Extension Extraction** | `strrchr()` to safely isolate the last `.` in a filename |
-| **Safe Path Building** | `snprintf()` to prevent buffer overflows |
-| **Undo Log Format** | `ORIGINAL_PATH -> TARGET_PATH` one line per move |
-| **Memory Management** | Static buffers with explicit bounds, zero leaks |
+| **Extension Extraction** | `strrchr()` to safely isolate the file extension |
+| **Safe Path Building** | `snprintf()` to prevent buffer overflow vulnerabilities |
+| **Undo Log Format** | `ORIGINAL_PATH -> TARGET_PATH` written sequentially |
+| **Memory Management** | Static memory buffers with zero leaks |
 
 ---
 
 ## 🔒 Safety Net – Blacklist & Collision Avoidance
 
-- Files with extension `.c` (source code) → **skipped**
-- Files with extension `.exe` (compiled binaries) → **skipped**
-- File named `organizer_log.txt` → **skipped**
-- If destination file already exists → **no overwrite** (operation aborted cleanly)
+* Files with extension `.c` (source code) → **skipped**
+* Files with extension `.exe` (compiled binaries) → **skipped**
+* File named `organizer_log.txt` → **skipped**
+* Destination file already exists → **no overwrite** (operation skipped)
 
 ---
 
 ## ▶️ Compilation & Usage
 
-### 🛠️ Build (requires `gcc`)
+### 🛠️ Build (Requires `gcc`)
+
 ```bash
-git clone https://github.com/Mandar099/file-organizer-c.git
+git clone [https://github.com/Mandar099/file-organizer-c.git](https://github.com/Mandar099/file-organizer-c.git)
 cd file-organizer-c
-gcc main.c -o organizer
+gcc main.c -o output/main.exe
+
 ```
 
 ### 🏃 Run
+
 ```bash
-./organizer         # (Linux/macOS)
-organizer.exe       # (Windows)
+./output/main.exe
+
 ```
 
-Then follow the on‑screen menu:
-```
+Then follow the on-screen menu:
+
+```text
 1. Organize a directory
 2. Undo last organization
 3. Exit
+
 ```
 
 ---
 
-## 📁 Project Structure (Single‑File)
+## 📁 Project Structure
 
-```
+```text
 file-organizer-c/
-├── main.c                # Complete source (portable, no headers)
-├── organizer_log.txt     # Auto‑generated undo log
+├── output/
+│   └── main.exe          # Compiled executable
+├── main.c                # Single-file source code
+├── organizer_log.txt     # Auto-generated undo log
 └── README.md
+
 ```
 
 ---
 
 ## 🌟 Advantages
 
-- **Native Speed** – compiled C runs directly on the metal, no runtime overhead.
-- **Tiny Footprint** – binary < 200 KB; runs from a USB stick.
-- **Zero Dependencies** – no Python, no Node.js, just the OS.
-- **Cross‑Platform** – `<dirent.h>` and `<sys/stat.h>` are POSIX, works on Windows/Linux/macOS with minor tweaks.
-- **Fool‑Proof** – dry‑run, blacklist, and undo make it safe to use even on critical folders.
+* **Native Speed**: Compiled C code executing directly at system level.
+* **Tiny Footprint**: Executable under ~200 KB; portable from USB drives.
+* **Zero External Dependencies**: Pure standard library implementation.
+* **Cross-Platform API**: Uses standard POSIX/Windows filesystem calls.
 
 ---
 
 ## 🚧 Future Roadmap
 
-- [ ] Recursive scanning (`-r` flag) for nested directories
-- [ ] Custom mapping via `config.ini` (e.g., `.mkv` + `.mp4` → `Videos/`)
-- [ ] Duplicate detection using MD5/SHA‑256 hashing
-- [ ] Optional GUI wrapper (Qt/FLTK)
+* [ ] Recursive directory scanning (`-r` flag)
+* [ ] Custom category mapping via configuration file
+* [ ] Duplicate file detection using MD5/SHA-256 hashes
+* [ ] Optional lightweight desktop GUI
 
 ---
 
 ## 🤝 Contribute
 
-Pull requests, feature suggestions, and bug reports are more than welcome!  
-Check the [Issues](https://github.com/Mandar099/file-organizer-c/issues) tab for open tasks.
+Pull requests and feature suggestions are welcome! Feel free to open an issue or submit a PR.
 
----
+```
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=150&section=footer&text=Star%20the%20repo%20if%20it%20saved%20you%20time!&fontSize=16&fontColor=ffffff&animation=twinkling" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/Mandar099/file-organizer-c">
-    <img src="https://img.shields.io/badge/⭐_Star_on_GitHub-100000?style=for-the-badge&logo=github&logoColor=white&color=black" />
-  </a>
-</p>
 ```
