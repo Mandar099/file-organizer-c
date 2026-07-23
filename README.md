@@ -143,8 +143,7 @@ file-organizer-c/
 
 ## 🤝 Contribute
 
-Pull requests and feature suggestions are welcome! Feel free to open an issue or submit a PR.
+Pull requests, feature suggestions, and bug reports are more than welcome!
+Check the Issues tab for open tasks.
 
-```
-
-```
+<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=150&section=footer&text=Star%20the%20repo%20if%20it%20saved%20you%20time!&fontSize=16&fontColor=ffffff&animation=twinkling" /> </p><p align="center"> <a href="https://github.com/Mandar099/file-organizer-c"> <img src="https://img.shields.io/badge/⭐_Star_on_GitHub-100000?style=for-the-badge&logo=github&logoColor=white&color=black" /> </a> </p> 
